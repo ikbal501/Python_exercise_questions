@@ -1,5 +1,8 @@
 import random
 import secrets
+import time
+
+import pyautogui
 
 "Q. Create a number guessing game"
 
@@ -28,3 +31,13 @@ while len(otpStr) < 6:
         otpStr += strNum
 
 print(otpStr)
+
+
+"Q. Python auto typing"
+
+time.sleep(5)
+
+pyautogui.write(
+    "ron Man is a 2008 American superhero film based on the Marvel Comics character Iron Man. Produced by Marvel Studios and distributed by Paramount Pictures",
+    interval=0.1,
+)
