@@ -99,7 +99,7 @@ rate limiting, and verification controls.
 
 ## Requirements
 
--   Python 3.6 or later
+-   Python 3.15.2
 -   No third-party packages required (`random` and `secrets` are part of
     Python's standard library)
 
