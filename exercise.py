@@ -38,6 +38,6 @@ print(otpStr)
 time.sleep(5)
 
 pyautogui.write(
-    "ron Man is a 2008 American superhero film based on the Marvel Comics character Iron Man. Produced by Marvel Studios and distributed by Paramount Pictures",
+    "ron Man is a 2008 American superhero film based on the Marvel Comics character Iron Man",
     interval=0.1,
 )
